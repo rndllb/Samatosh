@@ -1,8 +1,18 @@
+<p align="center">
+  <img src="docs/images/samatosh-logo.png" alt="Samatosh" width="160" />
+</p>
+
 # Samatosh
 
 Native macOS (SwiftUI) controller for **SAMA Q60 i** and **SAMA Q70** AIO cooler LCDs on Hackintosh — Turing / TURZX Rev C USB panels (`CT21INCH` → awake `20080411`, **480×480**).
 
 **Sama** + **Hackintosh** → **Samatosh**.
+
+<p align="center">
+  <img src="docs/images/app-screenshot.png" alt="Samatosh app" width="900" />
+</p>
+
+[Download v1.0.0](https://github.com/rndllb/Samatosh/releases/tag/v1.0.0) · macOS 14+ (universal)
 
 ## Features
 
@@ -38,4 +48,4 @@ Pump and fan curves stay on the motherboard headers; this app drives the LCD onl
 
 ## Brand
 
-App icon: white hexagon + spark on azure gradient (`Resources/Brand/samatosh-logo.png`). UI accent `#0D7BDC`.
+App icon: white hexagon + spark on azure gradient. UI accent `#0D7BDC`.
