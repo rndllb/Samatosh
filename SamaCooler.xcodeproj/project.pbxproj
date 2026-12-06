@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C9E389530BE440118820AE89 /* SamatoshTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C63DD2447B41678EBCB481 /* SamatoshTheme.swift */; };
+		C690EB0AF4C544A3B90F5A2D /* PanelProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD61014B0E884FC58C4AC825 /* PanelProfile.swift */; };
+		95DC4743A3B84A55B1D5CE07 /* MediaAdjustPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4D9F82AFC594D699DA4A2BB /* MediaAdjustPanel.swift */; };
+		F781C6E993D6483DB9ACAA70 /* MediaAdjustStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C695A857C36D40B7B9718718 /* MediaAdjustStore.swift */; };
+		7B26A7EDBD714293A94A1FF5 /* VideoPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BBF25045C84843A2C92812 /* VideoPlayer.swift */; };
+		8655E137A5514A66A8C6DC5D /* MediaTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8042566242F6468DBE601143 /* MediaTransform.swift */; };
+		056C63811C6FBE5C5D4B13A4 /* ThemeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DD6ACD048D7A465180EF591 /* ThemeStore.swift */; };
+		17BEBE3D4B4A65494E0D6EAD /* TuringRevCClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A6B147B475D8BDC67BD708 /* TuringRevCClient.swift */; };
+		242BB02E285E55195F120EBD /* SensorSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A4A2C378C7FB9C5A8B8F4F1 /* SensorSampler.swift */; };
+		283A47CA8A06C0E10BF0C68C /* SamaCoolerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F01329C8FD5E37482C9A5B0A /* SamaCoolerApp.swift */; };
+		3AC69137C57E1855B940185D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE334C4725FE2DDB2D56DDD /* ContentView.swift */; };
+		47A69AA50CA19B38E942B329 /* RevCCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = E760C1E0434EECD6F3B69C9F /* RevCCommands.swift */; };
+		70E7175616F1B337EB75D5AB /* RevCCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B3ACFA7FD845DC8E93E67E7 /* RevCCodecTests.swift */; };
+		7E1FF6E1D6EF598BFC395376 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6C03E2F7CDB1910DD3EFE /* AppModel.swift */; };
+		908519BD4C5BE2D4435D1580 /* AnimatedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 585EDADE0B2E302BC6599D03 /* AnimatedImage.swift */; };
+		B1AF78AFA95E36CE8B9ECC94 /* FrameEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 488ECF5F7F0BDA18F9344418 /* FrameEncoder.swift */; };
+		BC88C77C48A19F6620A63272 /* HUDCompositor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F621B47C52E964D465B360F5 /* HUDCompositor.swift */; };
+		C264FF9A5B513FBA0419F1FE /* SerialPort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A19DC8A9BC80AE0007999C4 /* SerialPort.swift */; };
+		C7B1518675D9053949006FA4 /* Themes in Resources */ = {isa = PBXBuildFile; fileRef = 1700A27D5C416A1B17BCCC9E /* Themes */; };
+		C8DFD5BA8B3A458F808A75A1 /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = EAFBDF6811B4FC1092A1716F /* Fonts */; };
+		FA1CD69E78FEE89E50E5104C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F15EEF4414827021585CA30F /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DAA7B8991E811D0CC23A76DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EEAD23D2BB610FEFD69F8BFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B37C80BBE4F51E5FA6AD7A15;
+			remoteInfo = SamaCooler;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C3C63DD2447B41678EBCB481 /* SamatoshTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamatoshTheme.swift; sourceTree = "<group>"; };
+		DD61014B0E884FC58C4AC825 /* PanelProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelProfile.swift; sourceTree = "<group>"; };
+		F4D9F82AFC594D699DA4A2BB /* MediaAdjustPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaAdjustPanel.swift; sourceTree = "<group>"; };
+		C695A857C36D40B7B9718718 /* MediaAdjustStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaAdjustStore.swift; sourceTree = "<group>"; };
+		14BBF25045C84843A2C92812 /* VideoPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayer.swift; sourceTree = "<group>"; };
+		8042566242F6468DBE601143 /* MediaTransform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaTransform.swift; sourceTree = "<group>"; };
+		09B1C2953EBF6B3210B2878F /* Samatosh.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Samatosh.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1700A27D5C416A1B17BCCC9E /* Themes */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Themes; path = Resources/Themes; sourceTree = SOURCE_ROOT; };
+		1DD6ACD048D7A465180EF591 /* ThemeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeStore.swift; sourceTree = "<group>"; };
+		3A19DC8A9BC80AE0007999C4 /* SerialPort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerialPort.swift; sourceTree = "<group>"; };
+		3AE334C4725FE2DDB2D56DDD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		488ECF5F7F0BDA18F9344418 /* FrameEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameEncoder.swift; sourceTree = "<group>"; };
+		585EDADE0B2E302BC6599D03 /* AnimatedImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedImage.swift; sourceTree = "<group>"; };
+		5EF6C03E2F7CDB1910DD3EFE /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		7B3ACFA7FD845DC8E93E67E7 /* RevCCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevCCodecTests.swift; sourceTree = "<group>"; };
+		9A4A2C378C7FB9C5A8B8F4F1 /* SensorSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorSampler.swift; sourceTree = "<group>"; };
+		B7A6B147B475D8BDC67BD708 /* TuringRevCClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuringRevCClient.swift; sourceTree = "<group>"; };
+		D352CEAAB6DA83360DFB6DF4 /* SamaCoolerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SamaCoolerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E760C1E0434EECD6F3B69C9F /* RevCCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevCCommands.swift; sourceTree = "<group>"; };
+		EAFBDF6811B4FC1092A1716F /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fonts; path = Resources/Fonts; sourceTree = SOURCE_ROOT; };
+		F01329C8FD5E37482C9A5B0A /* SamaCoolerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamaCoolerApp.swift; sourceTree = "<group>"; };
+		F15EEF4414827021585CA30F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F621B47C52E964D465B360F5 /* HUDCompositor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDCompositor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		44AFFD8B17CCCB0ABBDF3FBB /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				488ECF5F7F0BDA18F9344418 /* FrameEncoder.swift */,
+				E760C1E0434EECD6F3B69C9F /* RevCCommands.swift */,
+				DD61014B0E884FC58C4AC825 /* PanelProfile.swift */,
+				3A19DC8A9BC80AE0007999C4 /* SerialPort.swift */,
+				B7A6B147B475D8BDC67BD708 /* TuringRevCClient.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		555A7223313017CA027A668F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EAFBDF6811B4FC1092A1716F /* Fonts */,
+				1700A27D5C416A1B17BCCC9E /* Themes */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6315032C3620712BB75735D6 /* SamaCooler */ = {
+			isa = PBXGroup;
+			children = (
+				5EF6C03E2F7CDB1910DD3EFE /* AppModel.swift */,
+				F15EEF4414827021585CA30F /* Assets.xcassets */,
+				F01329C8FD5E37482C9A5B0A /* SamaCoolerApp.swift */,
+				44AFFD8B17CCCB0ABBDF3FBB /* Protocol */,
+				7FB965957CFFDAD1EF53F4ED /* Sensors */,
+				F7E87B9476E3D9AB7891F7FA /* Themes */,
+				98E842ABDC1A8A30BCBF647D /* UI */,
+			);
+			path = SamaCooler;
+			sourceTree = "<group>";
+		};
+		726408C30FD2926E5CFE8084 /* SamaCoolerTests */ = {
+			isa = PBXGroup;
+			children = (
+				7B3ACFA7FD845DC8E93E67E7 /* RevCCodecTests.swift */,
+			);
+			path = SamaCoolerTests;
+			sourceTree = "<group>";
+		};
+		7FB965957CFFDAD1EF53F4ED /* Sensors */ = {
+			isa = PBXGroup;
+			children = (
+				9A4A2C378C7FB9C5A8B8F4F1 /* SensorSampler.swift */,
+			);
+			path = Sensors;
+			sourceTree = "<group>";
+		};
+		98E842ABDC1A8A30BCBF647D /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				3AE334C4725FE2DDB2D56DDD /* ContentView.swift */,
+				C3C63DD2447B41678EBCB481 /* SamatoshTheme.swift */,
+				F4D9F82AFC594D699DA4A2BB /* MediaAdjustPanel.swift */,
+				F621B47C52E964D465B360F5 /* HUDCompositor.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		CC1B671C66BF80AC8F936213 = {
+			isa = PBXGroup;
+			children = (
+				555A7223313017CA027A668F /* Resources */,
+				6315032C3620712BB75735D6 /* SamaCooler */,
+				726408C30FD2926E5CFE8084 /* SamaCoolerTests */,
+				DEEAFD12BD2421F3A665F3FD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DEEAFD12BD2421F3A665F3FD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				09B1C2953EBF6B3210B2878F /* Samatosh.app */,
+				D352CEAAB6DA83360DFB6DF4 /* SamaCoolerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F7E87B9476E3D9AB7891F7FA /* Themes */ = {
+			isa = PBXGroup;
+			children = (
+				585EDADE0B2E302BC6599D03 /* AnimatedImage.swift */,
+				1DD6ACD048D7A465180EF591 /* ThemeStore.swift */,
+				C695A857C36D40B7B9718718 /* MediaAdjustStore.swift */,
+				14BBF25045C84843A2C92812 /* VideoPlayer.swift */,
+				8042566242F6468DBE601143 /* MediaTransform.swift */,
+			);
+			path = Themes;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6898A5B534A5D294FC01689B /* SamaCoolerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6292FD94F3AF60B55CE3E763 /* Build configuration list for PBXNativeTarget "SamaCoolerTests" */;
+			buildPhases = (
+				930277DD4A509EEF70881571 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D1BD86A69DD915234E4D61B7 /* PBXTargetDependency */,
+			);
+			name = SamaCoolerTests;
+			packageProductDependencies = (
+			);
+			productName = SamaCoolerTests;
+			productReference = D352CEAAB6DA83360DFB6DF4 /* SamaCoolerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B37C80BBE4F51E5FA6AD7A15 /* SamaCooler */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 952AD7E604293020E050115D /* Build configuration list for PBXNativeTarget "SamaCooler" */;
+			buildPhases = (
+				8D461812167155343F7719BF /* Sources */,
+				D1C80AC8503A14B6A28BA3D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SamaCooler;
+			packageProductDependencies = (
+			);
+			productName = SamaCooler;
+			productReference = 09B1C2953EBF6B3210B2878F /* Samatosh.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EEAD23D2BB610FEFD69F8BFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 4830D6E27A3F537983E64EEB /* Build configuration list for PBXProject "SamaCooler" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CC1B671C66BF80AC8F936213;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DEEAFD12BD2421F3A665F3FD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B37C80BBE4F51E5FA6AD7A15 /* SamaCooler */,
+				6898A5B534A5D294FC01689B /* SamaCoolerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D1C80AC8503A14B6A28BA3D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA1CD69E78FEE89E50E5104C /* Assets.xcassets in Resources */,
+				C8DFD5BA8B3A458F808A75A1 /* Fonts in Resources */,
+				C7B1518675D9053949006FA4 /* Themes in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D461812167155343F7719BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				908519BD4C5BE2D4435D1580 /* AnimatedImage.swift in Sources */,
+				F781C6E993D6483DB9ACAA70 /* MediaAdjustStore.swift in Sources */,
+				7B26A7EDBD714293A94A1FF5 /* VideoPlayer.swift in Sources */,
+				8655E137A5514A66A8C6DC5D /* MediaTransform.swift in Sources */,
+				7E1FF6E1D6EF598BFC395376 /* AppModel.swift in Sources */,
+				3AC69137C57E1855B940185D /* ContentView.swift in Sources */,
+				C9E389530BE440118820AE89 /* SamatoshTheme.swift in Sources */,
+				95DC4743A3B84A55B1D5CE07 /* MediaAdjustPanel.swift in Sources */,
+				B1AF78AFA95E36CE8B9ECC94 /* FrameEncoder.swift in Sources */,
+				BC88C77C48A19F6620A63272 /* HUDCompositor.swift in Sources */,
+				47A69AA50CA19B38E942B329 /* RevCCommands.swift in Sources */,
+				C690EB0AF4C544A3B90F5A2D /* PanelProfile.swift in Sources */,
+				283A47CA8A06C0E10BF0C68C /* SamaCoolerApp.swift in Sources */,
+				242BB02E285E55195F120EBD /* SensorSampler.swift in Sources */,
+				C264FF9A5B513FBA0419F1FE /* SerialPort.swift in Sources */,
+				056C63811C6FBE5C5D4B13A4 /* ThemeStore.swift in Sources */,
+				17BEBE3D4B4A65494E0D6EAD /* TuringRevCClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		930277DD4A509EEF70881571 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70E7175616F1B337EB75D5AB /* RevCCodecTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D1BD86A69DD915234E4D61B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B37C80BBE4F51E5FA6AD7A15 /* SamaCooler */;
+			targetProxy = DAA7B8991E811D0CC23A76DB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1973328E999FAAD650B8BE00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SamaCooler/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_NAME = Samatosh;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		725F2DED667DA113A3FDCADF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samatosh.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9965E6F917AE6BB8C0DB3E58 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Samatosh.app/Contents/MacOS/Samatosh";
+			};
+			name = Release;
+		};
+		B0D042C5EA707F761E457E17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samatosh.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D1347FC01F6611F2FCFFB161 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SamaCooler/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_NAME = Samatosh;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F37772C9F461107189C75537 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Samatosh.app/Contents/MacOS/Samatosh";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4830D6E27A3F537983E64EEB /* Build configuration list for PBXProject "SamaCooler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				725F2DED667DA113A3FDCADF /* Debug */,
+				B0D042C5EA707F761E457E17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6292FD94F3AF60B55CE3E763 /* Build configuration list for PBXNativeTarget "SamaCoolerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F37772C9F461107189C75537 /* Debug */,
+				9965E6F917AE6BB8C0DB3E58 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		952AD7E604293020E050115D /* Build configuration list for PBXNativeTarget "SamaCooler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1973328E999FAAD650B8BE00 /* Debug */,
+				D1347FC01F6611F2FCFFB161 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EEAD23D2BB610FEFD69F8BFD /* Project object */;
+}
