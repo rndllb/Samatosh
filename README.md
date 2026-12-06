@@ -12,7 +12,7 @@ Native macOS (SwiftUI) controller for **SAMA Q60 i** and **SAMA Q70** AIO cooler
   <img src="docs/images/app-screenshot.png" alt="Samatosh app" width="900" />
 </p>
 
-[Download v1.0.0](https://github.com/rndllb/Samatosh/releases/tag/v1.0.0) · macOS 14+ (universal)
+[Download v1.0.0](https://github.com/rndllb/Samatosh/releases/tag/v1.0.0) · macOS 14+ (Intel)
 
 ## Features
 
